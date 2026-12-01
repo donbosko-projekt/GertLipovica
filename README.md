@@ -1,0 +1,2 @@
+# GertLipovica
+Per projektin shkollor
